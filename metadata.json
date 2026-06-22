@@ -1,0 +1,6 @@
+{
+  "name": "Pack Digital Copa 2026",
+  "description": "Landing page de vendas do pack digital de figurinhas da Copa do Mundo FIFA 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
